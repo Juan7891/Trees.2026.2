@@ -1,4 +1,6 @@
-﻿namespace Backend
+﻿using System.Security.AccessControl;
+
+namespace Backend
 {
     public class BinaryNode<T>
     {
@@ -9,9 +11,11 @@
             Right = right;
         }
         
-        puclic T? Value { get; set; }
-        pucblic BinaryNode<T>? Left { get; set; }
-        pucblic BinaryNode<T>? Right { get; set; }
+        public T? Value { get; set; }
+        public BinaryNode<T>? Left { get; set; }
+        public BinaryNode<T>? Right { get; set; }
+
+        public bool Isleaf => Left == null && Right == null;
 
     }
 }
